@@ -1,7 +1,7 @@
 FROM debian:stable-slim
 
 RUN apt-get update && \
-    apt-get install -y dante-server && \
+    apt-get install -y danted && \
     rm -rf /var/lib/apt/lists/*
 
 COPY danted.conf /etc/danted.conf
