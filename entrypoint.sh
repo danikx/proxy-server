@@ -18,4 +18,4 @@ else
 fi
 
 echo "Starting Dante SOCKS5 server..."
-exec sockd -f /etc/danted.conf
+exec /usr/sbin/danted -f /etc/danted.conf
