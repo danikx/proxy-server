@@ -1,7 +1,7 @@
-FROM debian:stable-slim
+FROM ubuntu:22.04
 
 RUN apt-get update && \
-    apt-get install -y danted && \
+    DEBIAN_FRONTEND=noninteractive apt-get install -y dante-server && \
     rm -rf /var/lib/apt/lists/*
 
 COPY danted.conf /etc/danted.conf
